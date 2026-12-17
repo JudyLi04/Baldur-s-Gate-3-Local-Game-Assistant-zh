@@ -1,0 +1,26 @@
+# Player-specific and local runtime data
+/config.json
+/BG3-Companion.config.json
+/dist/
+*.exe
+.env
+.env.*
+*.lsv
+*.pak
+*.lsf
+*.loca
+*.webp
+*.log
+*.tmp
+*.bak
+*.zip
+*.7z
+*.dmp
+Savegames/
+userdata/
+PlayerProfiles/
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

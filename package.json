@@ -1,0 +1,16 @@
+{
+  "name": "bg3-local-companion",
+  "version": "1.2.0",
+  "private": true,
+  "description": "旅团手记 · 本地只读的博德之门 3 中文存档助手",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build:win": "node build-windows.mjs",
+    "test": "node --test"
+  }
+}
