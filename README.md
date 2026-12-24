@@ -10,6 +10,18 @@
 
 ## 快速开始
 
+# 旅团手记 v1.4.0 ｜ 三章隐藏遭遇与更新提醒
+
+**旧版用户请先关闭手册，下载本页 Assets 里的 BG3-Companion-v1.4.0-win-x64.exe，双击新版启动。** 原有 EXE 不会自动升级。Windows x64 需要 WebView2 运行时，无需 Node.js。使用自定义配置的玩家可将新版放回原目录。
+
+- 「探索路线 → 地点与遭遇」覆盖三章 107 处，新增第一章 23 处、第二章 18 处、第三章 28 处。包含无独立任务日志的可选区域、对话、战斗和机关。
+- 搜索“食人魔”“幽影獒犬”“萨林”或“骨刺手套”查看路线、备战及获取条件。新增内容会改变进度百分比的分母。
+- 对能从随身物品核实的取物目标自动标记。没有充分证据的遭遇仍可手动确认。
+- 可从侧栏「检查更新」开启启动提醒，默认关闭。只查询 GitHub 公开发行页，不上传游戏数据，不会自动安装。
+- 本程序未做 Windows 发布者签名。附 SHA256SUMS.txt 供核对，下载后可在 PowerShell 执行 `Get-FileHash .\BG3-Companion-v1.4.0-win-x64.exe`。
+
+[今后请从这里查看最新正式版](https://github.com/JudyLi04/Baldur-s-Gate-3-Local-Game-Assistant-zh/releases/latest)
+
 ### 玩家使用 Windows 单文件版
 
 1. 在 GitHub 仓库的 **Releases → Assets** 中下载 `BG3-Companion-v1.2.0-win-x64.exe`。只需要这一个文件，无需安装 Node.js、解压源码或下载其他玩家的存档。
